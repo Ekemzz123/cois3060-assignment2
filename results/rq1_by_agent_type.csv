@@ -1,0 +1,13 @@
+agent_group,issues,assigned,assigned_pct
+Other,6,5,83.3
+CodeRabbit,1954,1449,74.2
+SWE_agent,310,93,30.0
+Kiro,63,18,28.6
+Gemini_Code_Assist,254,65,25.6
+PR_Agent,55,11,20.0
+Aider,68,11,16.2
+Devin,546,75,13.7
+Claude_Code,877,109,12.4
+Jules,49,6,12.2
+Amazon_Q,108,12,11.1
+Sweep,692,54,7.8

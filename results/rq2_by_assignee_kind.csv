@@ -1,0 +1,4 @@
+kind,issues,closed_pct,median_ttc,median_comments,mean_comments
+Bot assignee,149,91.9,12.2,0.0,1.3
+Human assignee only,1759,62.1,165.9,0.0,1.3
+Unassigned,3074,67.1,25.6,1.0,1.8
