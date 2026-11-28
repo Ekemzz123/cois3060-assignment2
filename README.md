@@ -1,4 +1,4 @@
-# Replication package: Assignment of GitHub Issues Created by AI Coding Agents
+# Package: Assignment of GitHub Issues Created by AI Coding Agents
 
 COIS-3060H Software Processes, Assignment 2 (Mini Empirical Study), RQ set 11 (Assignment).
 Author: Ekeminiabasi Udodong
